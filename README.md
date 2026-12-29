@@ -19,8 +19,7 @@ This is a Weather Application built using React. It allows users to search for a
 
 ## Project Screenshot
 
-![Weather Application](screenshots/weather-dashboard.png)
-
+![Weather Application](screenshots/weather%20application.png)
 ## How to Run the Project
 
 1. Clone or download this repository.
